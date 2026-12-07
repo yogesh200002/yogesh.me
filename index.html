@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yogesh S</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  
+  </head>
+
+
+  <body>
+    <div>
+      <img
+        src="https://media1.tenor.com/m/5jMowsDfBv8AAAAC/iron-man-hammering.gif"
+        alt="Iron Man Hammering"
+      />
+      <span
+        >Vibe Slopped my old site too close to the sun💀. Nuking☢️ and
+        rebuilding🔧 again.</span
+      >
+      <div id="about">
+        TLDR; Frontend Developer by choice (Can be a full stack to flex💪
+        backend developers), Has
+        <span id="workyear"></span> YOE from pre gpt era to current slop era in JavaScript / Typescript
+        ecosystem. Currently leading frontend in
+        <a href="http://lucioai.com">Lucio AI</a>.
+      </div>
+      <div id="links">
+        <a href="mailto:yogeshvishal98@gmail.com"
+          >✉️ to send job offers (pls)</a
+        >
+        ⋅
+        <a href="https://www.linkedin.com/in/yogesh-s-8050971a6/">Lin**dIn</a> ⋅
+        <a id="github_link" href="https://github.com/yogesh200002">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/gh_white.png" />
+            <img src="./assets/gh_black.png" alt="GitHub" />
+          </picture>
+          Side projects that haven't seen the light</a
+        >
+      </div>
+    </div>
+  </body>
+  <script>
+    const diffInWorkYear = new Date().getFullYear() - 2021;
+    document.getElementById("workyear").textContent = `${diffInWorkYear}+`;
+  </script>
+</html>
