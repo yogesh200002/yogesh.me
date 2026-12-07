@@ -1,0 +1,52 @@
+:root {
+    color-scheme: light dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Geist Mono";
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+
+    >div {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #about{
+        text-align: center;
+        width: 50%;
+    }
+
+    img {
+        height: 250px;
+        width: 250px;
+    }
+
+    span {
+        text-align: center;
+    }
+
+    #links #github_link img {
+        height: 10px;
+        width: 10px;
+    }
+}

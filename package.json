@@ -6,5 +6,8 @@
   "engines": {
     "node": ">=26"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
 }
